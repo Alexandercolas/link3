@@ -1,39 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> link3</title>
-    <link rel="stylesheet" href="stylo.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="XIGUARD RDX — enlaces, proyectos y presencia digital de Alexander Colás.">
+  <meta name="theme-color" content="#070b16">
+  <title>XIGUARD RDX — Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-    <section>
-    <div>
-        <img src="imag.jpg" alt="">
-    </div>
-    <h2>ALEXANDER COLAS</h2>
-    <p>Alexander Colas is a software engineer with a passion for developing innovative solutions to complex problems. With a background in computer science and extensive experience in full-stack development, he excels in creating efficient and scalable applications.</p>
-    <p>In his free time, Alexander enjoys contributing to open-source projects and exploring new technologies. He is also an avid traveler and loves to document his adventures through photography and writing.</p>
+  <main class="link-hub">
+    <header class="profile">
+      <div class="portrait">
+        <img src="assets/images/founder-alexander-colas.jpg" alt="Ilustración de Alexander Colás">
+      </div>
+      <p class="eyebrow">Tecnología · Productos · Comunidad</p>
+      <h1>XIGUARD RDX<span>.</span></h1>
+      <p class="intro">
+        Un punto de acceso a mis proyectos, trabajo y canales profesionales.
+      </p>
+    </header>
 
-    <h3>CONTACT ME</h3>
-    <ul>
-        
-       <a href="https://www.instagram.com/alexander_colas?igsh=YWNqZWN2bWhtcGpv" class="AUNO" >INSTAGRAM</a>
-       <BR></BR>
-        <a href="https://www.linkedin.com/in/alexander-col%C3%A1s-b48ba2234?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="ADOS">LINKEDIN</a>
-   <BR></BR>
-        <a href="https://www.facebook.com/marketplace/?ref=app_tab" class="ATRES">FACEBOOK</a>
-        <BR></BR>
-        <a href="c:\Users\alexander colas\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\A79D43FA62518CF9695F75A54AE62614\Imagen de WhatsApp 2025-06-09 a las 22.52.43_0360d2ac.jpg" class="ACUATRO">WHATSAPP</a>
-        
-   
-       
-    </ul> 
+    <nav class="links" aria-label="Enlaces de XIGUARD RDX">
+      <a class="link-card link-card--featured" href="https://ozama-chess.onrender.com/" target="_blank" rel="noopener noreferrer">
+        <span class="link-number">01</span>
+        <span class="link-copy">
+          <strong>Ozama Chess</strong>
+          <small>Plataforma y comunidad de ajedrez</small>
+        </span>
+        <span class="link-badge">Proyecto</span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://portafolio-x-eta.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <span class="link-number">02</span>
+        <span class="link-copy">
+          <strong>Portafolio profesional</strong>
+          <small>Experiencia, habilidades y trabajo</small>
+        </span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://github.com/Alexandercolas" target="_blank" rel="noopener noreferrer">
+        <span class="link-number">03</span>
+        <span class="link-copy">
+          <strong>GitHub</strong>
+          <small>Código y repositorios</small>
+        </span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://www.linkedin.com/in/alexander-col%C3%A1s-b48ba2234" target="_blank" rel="noopener noreferrer">
+        <span class="link-number">04</span>
+        <span class="link-copy">
+          <strong>LinkedIn</strong>
+          <small>Perfil y trayectoria profesional</small>
+        </span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://www.instagram.com/alexander_colas" target="_blank" rel="noopener noreferrer">
+        <span class="link-number">05</span>
+        <span class="link-copy">
+          <strong>Instagram</strong>
+          <small>Contenido y novedades</small>
+        </span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="mailto:axccolas@gmail.com?subject=Contacto%20desde%20XIGUARD%20RDX">
+        <span class="link-number">06</span>
+        <span class="link-copy">
+          <strong>Contacto</strong>
+          <small>axccolas@gmail.com</small>
+        </span>
+        <span class="link-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+
     <footer>
-        <br>
-        <p>© 2025 Alexander Colas. All rights reserved.</p>
-        <p>Designed by Alexander Colas</p>
+      <span>© <span id="year"></span> XIGUARD RDX</span>
+      <span>Construido por Alexander Colás</span>
     </footer>
-     </section>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
