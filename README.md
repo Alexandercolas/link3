@@ -1,6 +1,6 @@
-# XIGUARD RDX — Links
+# Alexander Colás — Enlaces
 
-Página de enlaces oficial de XIGUARD RDX y Alexander Colás.
+Página personal de enlaces profesionales de Alexander Colás.
 
 ## Enlaces incluidos
 
@@ -21,8 +21,7 @@ Página de enlaces oficial de XIGUARD RDX y Alexander Colás.
 └── assets/
     └── images/
         ├── favicon.png
-        ├── founder-alexander-colas.jpg
-        └── xiguard-rdx-logo.png
+        └── founder-alexander-colas.jpg
 ```
 
 Para añadir un nuevo enlace, duplica una tarjeta `.link-card` en `index.html` y actualiza su número, título, descripción y destino.
